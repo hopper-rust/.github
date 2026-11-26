@@ -7,9 +7,12 @@
 > Hopper is not an official Horizon project. It is made by mod authors, for mod authors.
 
 - **Library:** a shared list of "this Fabric thing is this Horizon thing", one small file per mapping, open to pull requests.
-- **Checker (coming):** paste a Modrinth link and see whether the mod can be ported: license, what maps, what doesn't.
-- **Generator (coming):** a ready Horizon mod project with TODOs where the logic goes.
+- **Checker:** paste a Modrinth link and see whether the mod can be ported: license, what maps, what doesn't.
+- **Generator and converter:** a Horizon mod project that builds, with the code Hopper could convert and TODOs for the rest.
+- **Finished ports:** Fabric mods already ported and published on the Horizon registry.
 
 No AI inside: everything is plain rules and files written by people. License first: Hopper never helps port all-rights-reserved or obfuscated mods, and every port credits the original.
 
-**Start here:** [hopper-rust/hopper](https://github.com/hopper-rust/hopper) · [Add a mapping](https://github.com/hopper-rust/hopper/blob/main/CONTRIBUTING.md)
+**Try it:** [usehopper.dev](https://usehopper.dev) · **Chat:** [Discord](https://discord.gg/kKqTbptz2T)
+
+**Start here:** [hopper-rust/hopper](https://github.com/hopper-rust/hopper) · [Contributing](https://github.com/hopper-rust/hopper/blob/main/CONTRIBUTING.md)
