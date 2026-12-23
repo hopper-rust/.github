@@ -13,7 +13,7 @@
 
 <p align="center">
   <b>Port Fabric and NeoForge client mods to <a href="https://github.com/horizon-rust/horizon">Horizon</a> and <a href="https://playsunrise.net">Sunrise</a>.</b><br>
-  A rule-based tool, made by mod authors for mod authors. No AI inside: plain rules and a library written by people.
+  A rule-based tool, made by mod authors for mod authors. It runs on plain rules and an open library, and never calls an AI model.
 </p>
 
 <table align="center">
