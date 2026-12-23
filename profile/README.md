@@ -18,10 +18,10 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="25%"><b>📚 Library</b><br><sub>About 1,500 mappings from Fabric, NeoForge and Minecraft names to Horizon and Sunrise.</sub></td>
-    <td align="center" width="25%"><b>🔎 Checker</b><br><sub>Paste a Modrinth link, get <i>easy</i>, <i>partial</i> or <i>needs a person</i>. License first.</sub></td>
+    <td align="center" width="25%"><b>📚 Library</b><br><sub>More than 3,200 mappings from Fabric, NeoForge and Minecraft names to Horizon and Sunrise.</sub></td>
+    <td align="center" width="25%"><b>🔎 Checker</b><br><sub>Paste a Modrinth link, get <i>easy</i>, <i>partial</i> or <i>hard</i>. License first.</sub></td>
     <td align="center" width="25%"><b>🧰 Generator</b><br><sub>A Horizon or Sunrise starter project that builds, with TODOs for the rest.</sub></td>
-    <td align="center" width="25%"><b>✅ Finished ports</b><br><sub>Mods already ported, tested and published on the Horizon registry.</sub></td>
+    <td align="center" width="25%"><b>🚧 Auto porter</b><br><sub>Planned: a finished mod from a link. <a href="https://usehopper.dev/auto-porter">Why it isn't possible yet</a></sub></td>
   </tr>
 </table>
 
